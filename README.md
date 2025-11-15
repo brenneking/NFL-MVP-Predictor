@@ -106,3 +106,7 @@ Performance metrics are printed when the script runs.
 - **imbalanced-learn**: SMOTE for handling imbalanced data
 - **nfl_data_py**: Fetching NFL player information (for name mapping)
 - **numpy**: Numerical computations
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
