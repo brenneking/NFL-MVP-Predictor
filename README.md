@@ -33,15 +33,20 @@ This project was built to understand and implement core machine learning concept
 
 ## Dataset
 
-The training dataset (`player_data_with_mvp_2000-2023.csv`) contains NFL player statistics from 2000 to 2023 with the following important note:
+The training dataset (`player_data_with_mvp_2000-2023.csv`) contains NFL player statistics from 2000 to 2023 with the following important notes:
 
-**⚠️ Data Labeling**: The MVP labels in the dataset were **manually altered** to indicate who won the MVP award each year. This means:
-- The `is_mvp` column was manually verified/adjusted based on historical MVP award records
+### Data Sources
+- **Player Statistics**: Retrieved using the `nfl_data_py` library, which provides comprehensive NFL player performance data
+- **MVP Labels**: The `is_mvp` column was **manually altered** to indicate who won the MVP award each year
+
+**⚠️ Data Labeling**: This means:
+- Player statistics were sourced from `nfl_data_py` (a comprehensive NFL data library)
+- The MVP awards were manually verified/adjusted based on historical records
 - Each row represents a player-season combination
 - Only one player per season has `is_mvp=1` (the actual MVP winner)
 - All other players have `is_mvp=0`
 
-The prediction dataset (`new_player_data_2024.csv`) contains current season player statistics without MVP labels, which the model predicts.
+The prediction dataset (`new_player_data_2024.csv`) contains current season player statistics (also from `nfl_data_py`) without MVP labels, which the model predicts.
 
 ## Project Structure
 
