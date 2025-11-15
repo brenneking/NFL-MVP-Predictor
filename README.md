@@ -1,4 +1,4 @@
-# MVP Predictor
+# NFL MVP Predictor
 
 A machine learning project that predicts NFL MVP candidates based on player statistics.
 
